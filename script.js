@@ -184,7 +184,6 @@ $("skill-list").innerHTML = Object.entries(skills).map(([group, items]) => `
 $("edu-list").innerHTML = education.map(e => `
   <div class="edu-item"><span class="date">${e.period}</span><h3>${e.degree}</h3><p>${e.school} · ${e.detail}</p></div>`).join("");
 
-$("year").textContent = String(new Date().getFullYear());
 
 const root = document.documentElement;
 let savedTheme = null;
