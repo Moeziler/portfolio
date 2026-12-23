@@ -97,6 +97,7 @@ const experience = [
 const certifications = [
   { name: "Financial Modeling & Valuation Analyst (FMVA)®", issuer: "Corporate Finance Institute", date: "Nov 2022", url: "http://credentials.corporatefinanceinstitute.com/1139b2b8-9f96-4d07-807b-1df080b7f478", featured: true },
   { name: "Travel Industry Fundamentals", issuer: "Amadeus", date: "Aug 2026", url: "https://drive.google.com/file/d/1-Yu9hkKelAU5FKq_GAxgMa086N24MUpw/view?usp=sharing", featured: true },
+  { name: "Introduction to Claude Cowork", issuer: "Anthropic · Claude Academy", date: "Oct 2026", url: "https://academy.claude.com/verify/2502ad7d4bbf8350903a9ddc0d3425d8", featured: true },
   { name: "Claude 101", issuer: "Anthropic", date: "May 2026", url: "https://verify.skilljar.com/c/p5vc7tc3pmaq", featured: true },
   { name: "Digital Marketing", issuer: "Udemy", date: "Dec 2025", url: "https://www.udemy.com/certificate/UC-dd5fbb07-abb9-4a4a-bd4a-f1aeb8aed436/", featured: true },
   { name: "Inbound Sales", issuer: "HubSpot Academy", date: "Jun 2024", url: "https://app-eu1.hubspot.com/academy/achievements/054qbdpj/en/1/moses-anyanwu/inbound-sales", featured: true },
